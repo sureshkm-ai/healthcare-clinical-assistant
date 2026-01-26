@@ -1,0 +1,26 @@
+[
+    {
+        "condition": "Common Cold",
+        "symptoms": ["runny nose", "sore throat", "cough", "sneezing", "mild fever"],
+        "severity": "mild",
+        "tests": ["None typically needed"],
+        "info": "Viral infection, self-limiting, rest and fluids recommended",
+        "category": "respiratory"
+    },
+    {
+        "condition": "Influenza",
+        "symptoms": ["high fever", "body aches", "fatigue", "dry cough", "headache"],
+        "severity": "moderate",
+        "tests": ["Rapid influenza test", "PCR test"],
+        "info": "Viral infection, antiviral medications may help if caught early",
+        "category": "respiratory"
+    },
+    {
+        "condition": "Migraine",
+        "symptoms": ["severe headache", "nausea", "sensitivity to light", "visual disturbances"],
+        "severity": "moderate",
+        "tests": ["Medical history review", "Neurological exam"],
+        "info": "Recurrent headache disorder, triggers vary by individual",
+        "category": "neurological"
+    }
+]
