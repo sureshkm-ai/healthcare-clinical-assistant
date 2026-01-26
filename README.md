@@ -1,4 +1,21 @@
-# [Project Name]
+# Healthcare Clinical Assistant
+AI-powered clinical decision support system for educational purposes.
+
+## Live Demo
+[Coming soon]
+
+## Features
+- Symptom analysis
+- Possible diagnosis suggestions
+- Test recommendations
+- Medical information retrieval
+
+## Tech Stack
+- **Platform:** Google Cloud Platform
+- **Agents:** LangGraph
+- **LLM:** Vertex AI (Gemini Pro)
+- **Database:** Firestore
+- **Deployment:** Cloud Run
 
 [![CI](https://github.com/sureshkm-ai/project-name/workflows/CI/badge.svg)](https://github.com/sureshkm-ai/project-name/actions)
 [![codecov](https://codecov.io/gh/sureshkm-ai/project-name/branch/main/graph/badge.svg)](https://codecov.io/gh/sureshkm-ai/project-name)

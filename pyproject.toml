@@ -1,7 +1,7 @@
 [project]
-name = "project-name"  # Replace when using template
+name = "healthcare-clinical-assistant"
 version = "0.1.0"
-description = "Production Agentic AI System"  # Replace when using template
+description = "AI-powered clinical decision support system"
 authors = [
     {name = "Suresh Kumar Maddala", email = "msk88.in@gmail.com"}
 ]
